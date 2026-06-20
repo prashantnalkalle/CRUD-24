@@ -150,6 +150,11 @@ function patchdata(res){
 
     Addpost.classList.add('d-none')
     Updatepost.classList.remove('d-none') 
+
+    inputform.scrollIntoView({
+        behavior :'smooth',
+        block : 'start' 
+    })
 }
 function onupdatehandl(){
     let updateId = localStorage.getItem('EditId')
@@ -185,6 +190,17 @@ function updateOnUI(updateObj){
     Updatepost.classList.add('d-none') 
     snackbar(`The Post with id ${updateId} is Updated Successfully!!!`,'success')
     tooltip()
+     div.scrollIntoView({
+        behavior: 'smooth',
+        block: 'center'
+    });
+
+    div.classList.add('highlight');
+
+    setTimeout(() => {
+        div.classList.remove('highlight');
+    }, 4000);
+
 }
 
 function OnRemove(id){

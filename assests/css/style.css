@@ -37,6 +37,11 @@ body{
 
 }
 
+.highlight{
+    border: 2px solid white;
+    border-radius: 18px;
+}
+
 .spinner{
     position: fixed;
     top: 0;
