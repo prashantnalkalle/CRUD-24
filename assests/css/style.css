@@ -1,0 +1,50 @@
+body{
+    background-color: rgb(28, 30, 91);
+}
+
+.postcard{
+    background: #1e293b;
+    border: 1px solid rgba(255, 255, 255, .08);
+    border-radius: 18px;
+    color: #fff;
+    overflow: hidden;
+    transition: .3s ease;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .35);
+}
+
+.postcard:hover{
+    transform: scale(1.09);
+}
+
+.card-header{
+    background-color: #0f172a;
+    border-radius:16px;
+    color: aliceblue;
+}
+.card-header h2{
+    height: 45px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.card-body{
+    background-color: rgb(28, 30, 91);
+    color: aliceblue;
+}
+.card-footer{
+    background-color: #0f172a;
+
+}
+
+.spinner{
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, .75);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
